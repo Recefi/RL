@@ -1,0 +1,13 @@
+gymnasium[atari,accept-rom-license,classic-control]
+ale_py
+ipython
+ipywidgets
+notebook
+matplotlib
+moviepy
+numpy==1.26.4
+opencv-python==4.9.0.80
+scipy
+tensorboard
+torch --index-url https://download.pytorch.org/whl/cu121
+torchvision --index-url https://download.pytorch.org/whl/cu121
